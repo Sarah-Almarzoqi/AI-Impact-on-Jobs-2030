@@ -28,6 +28,7 @@ Our goal is to turn data into clear and useful insights through simple and inter
 Tool	Purpose
 📊 Power BI Desktop	Building and designing the interactive dashboard
 🧹 Power Query	Cleaning and preparing data
+🧮 DAX Creating measures and calculations
 🐙 GitHub	Organizing and documenting 
 ☁️ Power BI Service Publishing, creating, and sharing interactive dashboards
 
